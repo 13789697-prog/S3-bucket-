@@ -1,0 +1,2 @@
+Amazon S3 practical task
+Object storage test file.
